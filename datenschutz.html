@@ -22,7 +22,7 @@ h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:1.6rem}li{margin:.3rem 0}a{c
 <li>Nutzungszähler und Kostenprotokoll: Wie viele KI-Auswertungen und KI-Bilder ein Haushalt im Monat nutzt, mit Modell, Datenmenge und Kosten je Anfrage (ohne Inhalte). Zweck: Kostenbegrenzung.</li>
 <li>Startcredits nur einmal je Person: Beim Anlegen eines Haushalts speichern wir einen Prüfwert (Hash) eurer E-Mail-Adresse, nicht die Adresse im Klartext. Zweck: Schutz vor Missbrauch der kostenlosen Credits.</li>
 <li>Rezept per Sprache: Die Spracherkennung übernimmt der Spracherkennungsdienst eures Android-Handys (in der Regel Google); die App erhält nur den erkannten Text, keine Tonaufnahme. Das Vorlesen von Rezepten läuft auf dem Handy.</li>
-<li>Weckwort beim Vorlesen (nur wenn ihr den Schalter einschaltet): Dann hört das Mikrofon mit, solange das Vorlese-Fenster sichtbar ist. Die Erkennung läuft vollständig auf dem Handy; Ton und erkannte Wörter werden weder gespeichert noch gesendet.</li>
+<li>Weckwort beim Vorlesen (nur wenn ihr den Schalter einschaltet): Dann hört das Mikrofon mit, solange das Vorlese-Fenster sichtbar ist. Die Erkennung läuft vollständig auf dem Handy; Ton und erkannte Wörter werden weder gespeichert noch gesendet. Beim ersten Einschalten lädt die App nach eurer Bestätigung einmalig das Sprachmodell aus unserem Speicher bei Supabase herunter; dabei fallen wie bei jedem Abruf technische Verbindungsdaten (zum Beispiel die IP-Adresse) an.</li>
 <li>Unbekannte Namen: Selbst angelegte Artikelnamen der Einkaufsliste und Zutatennamen, die die App nicht kennt, werden ohne Bezug zu Haushalt oder Person gesammelt, um Artikelkatalog und Nährwerttabelle zu ergänzen.</li>
 <li>Es gibt keine Werbung, kein Tracking und keine Auswertung eures Verhaltens.</li>
 </ul>
@@ -31,7 +31,7 @@ h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:1.6rem}li{margin:.3rem 0}a{c
 <li>Supabase (Rechenzentrum Frankfurt, EU): Konto, Rezepte, Listen, Plan.</li>
 <li>Google Drive des Haushalts-Besitzers: Fotos und Übersichtsbilder (Ordner „Rezeptbilder“). Die App nutzt nur die Berechtigung „drive.file“ und sieht ausschließlich Dateien, die sie selbst angelegt hat – keine anderen Dateien. Mitglieder des Haushalts brauchen keinen eigenen Drive-Zugriff.</li>
 <li>Google (Anmeldung): Anmeldung mit eurem Google-Konto.</li>
-<li>OpenAI (USA): Wenn ihr ein Rezept aus Foto, Link oder gesprochenem Text auslesen oder ein KI-Bild erzeugen lasst, werden die dafür nötigen Inhalte (Foto, Seitentext bzw. euer Text, bei Bildern Titel, Beschreibung und Zutaten) an OpenAI übermittelt. Die Übermittlung geschieht nur auf euren Auftrag, nie im Hintergrund. Es werden kein Name und keine E-Mail-Adresse mitgeschickt.</li>
+<li>OpenAI (USA): Wenn ihr ein Rezept aus Foto, Link oder gesprochenem Text auslesen oder ein KI-Bild erzeugen lasst, werden die dafür nötigen Inhalte (Foto, Seitentext bzw. euer Text, bei Bildern Titel, Beschreibung, Zutaten und euer freiwilliger Hinweis zum Aussehen) an OpenAI übermittelt. Die Übermittlung geschieht nur auf euren Auftrag, nie im Hintergrund. Es werden kein Name und keine E-Mail-Adresse mitgeschickt.</li>
 <li>Amazon (nur wenn ihr die Alexa-Kopplung nutzt): Artikelnamen, die ihr per Sprache auf die Einkaufsliste setzt.</li>
 <li>Eingebauter Browser: Wenn ihr Webseiten aufruft, gelten die Datenschutzbestimmungen der jeweiligen Seite. Die App speichert eure Adressen und Reiter nur auf dem Handy.</li>
 </ul>
